@@ -1,4 +1,4 @@
-# Okta-SaaS-License-Reclaim-Report
+# Okta SaaS License Reclaim Report
 
 A read-only PowerShell report that finds **paid SaaS licenses nobody is using**. It compares every Okta app assignment against real SSO sign-ins from the Okta System Log, flags unused or stale assignments, shows *how* each license was granted (directly or through a group), and estimates the monthly and yearly savings.
 
